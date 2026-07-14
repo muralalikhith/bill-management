@@ -1,0 +1,6 @@
+{
+  "name": "Electricity Bill Management System",
+  "description": "A comprehensive SQL-based database design, developer playground, and interactive billing dashboard featuring normalized relational schemas, ER diagrams, data dictionaries, and complex report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
